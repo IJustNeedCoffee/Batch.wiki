@@ -1,1 +1,1 @@
-Hello ! Here is my batch source code ! Enjoy ;)
+Hello world !
